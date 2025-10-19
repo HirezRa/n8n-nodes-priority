@@ -15,15 +15,31 @@ A comprehensive n8n community node for Priority ERP systems integration via REST
 
 ## Quick Start
 
-**Install the node:**
+### 1. Install the Node
 ```bash
 npm install n8n-nodes-priority
 ```
 
-**Demo Environment (Free Testing):**
-- **URL**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp`
+### 2. Configure Credentials in n8n
+- Go to **Credentials** → **Add Credential**
+- Search for **"Priority REST API"**
+- Enter your Priority system details:
+  - **Service Root URL**: `https://your-priority-system.com/odata/`
+  - **Authentication**: Choose Basic, PAT, or OAuth2
+  - **Username/Password** or **Access Token**
+
+### 3. Use the Node in Workflows
+- Add **"Priority"** node to your workflow
+- Select the **resource** (Entity, Webhook, Batch, etc.)
+- Choose the **operation** (Get, Create, Update, etc.)
+- Configure parameters and run
+
+### 4. Demo Environment (Free Testing)
+Use Priority's demo environment for testing:
+- **Service Root**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp`
 - **Username**: `apidemo`
 - **Password**: `123`
+- **Note**: Demo data is read-only
 
 ## Documentation
 
@@ -34,7 +50,18 @@ npm install n8n-nodes-priority
 - 🔗 **[Priority REST API Documentation](https://prioritysoftware.github.io/restapi/)**
 - 🔗 **[Priority Webhooks Documentation](https://prioritysoftware.github.io/webhooks)**
 
-## Quick Start
+## GitHub Setup
+
+> ⚠️ **Important**: The npm package is ready, but you need to create the GitHub repository first!
+
+### Quick Setup:
+1. **Create Repository**: Go to https://github.com/HirezRa and create `n8n-nodes-priority`
+2. **Push Code**: Run `git push -u origin master` from the project directory
+3. **Create Release**: Tag version `v0.3.5` in GitHub
+
+📋 **[Detailed GitHub Setup Instructions](GITHUB_SETUP_INSTRUCTIONS.md)**
+
+## Development
 
 > [!TIP]
 > **New to building n8n nodes?** The fastest way to get started is with `npm create @n8n/node`. This command scaffolds a complete node package for you using the [@n8n/node-cli](https://www.npmjs.com/package/@n8n/node-cli).
