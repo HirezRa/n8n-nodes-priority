@@ -1,8 +1,38 @@
-![Banner image](https://user-images.githubusercontent.com/10284570/173569848-c624317f-42b1-45a6-ab09-f0ea3c247648.png)
+# n8n-nodes-priority
 
-# n8n-nodes-starter
+A comprehensive n8n community node for Priority ERP systems integration via REST API (OData v4.0).
 
-This starter repository helps you build custom integrations for [n8n](https://n8n.io). It includes example nodes, credentials, the node linter, and all the tooling you need to get started.
+## Features
+
+- ✅ **Complete Priority Integration**: Full CRUD operations, advanced queries, attachments, text operations
+- ✅ **Multiple Authentication**: Basic, PAT, OAuth2 with PKCE support
+- ✅ **Advanced Querying**: $filter, $orderby, $select, $expand, $since, pagination
+- ✅ **Batch Operations**: Multiple operations with dependencies
+- ✅ **Webhooks**: Event notifications (requires Webhooks module)
+- ✅ **Metadata Management**: System and version information
+- ✅ **Performance Optimized**: Built-in pagination and query optimization
+- ✅ **Comprehensive Documentation**: Detailed examples and best practices
+
+## Quick Start
+
+**Install the node:**
+```bash
+npm install n8n-nodes-priority
+```
+
+**Demo Environment (Free Testing):**
+- **URL**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp`
+- **Username**: `apidemo`
+- **Password**: `123`
+
+## Documentation
+
+- 📖 **[Complete Usage Guide](USAGE_GUIDE.md)** - Comprehensive examples and best practices
+- 📖 **[Hebrew Usage Guide](PRIORITY_NODE_USAGE_GUIDE.md)** - מדריך שימוש מקיף בעברית
+- 📖 **[Enhanced API Documentation](priority_api_enhanced.md)** - Detailed API reference with examples
+- 🔗 **[Priority Developer Portal](https://prioritysoftware.github.io/)**
+- 🔗 **[Priority REST API Documentation](https://prioritysoftware.github.io/restapi/)**
+- 🔗 **[Priority Webhooks Documentation](https://prioritysoftware.github.io/webhooks)**
 
 ## Quick Start
 

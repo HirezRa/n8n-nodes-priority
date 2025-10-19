@@ -1,19 +1,24 @@
 {
-	"name": "n8n-nodes-<...>",
-	"version": "0.1.0",
-	"description": "",
+	"name": "n8n-nodes-priority",
+	"version": "0.3.5",
+	"description": "n8n community node for Priority REST (OData) API with comprehensive documentation and examples",
 	"license": "MIT",
-	"homepage": "",
+	"homepage": "https://github.com/HirezRa/n8n-nodes-priority#readme",
 	"keywords": [
-		"n8n-community-node-package"
+		"n8n-community-node-package",
+		"priority",
+		"odata",
+		"rest-api",
+		"erp",
+		"business-management"
 	],
 	"author": {
-		"name": "",
-		"email": ""
+		"name": "Erez",
+		"email": "kiai66@gmail.com"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/<...>/n8n-nodes-<...>.git"
+		"url": "https://github.com/HirezRa/n8n-nodes-priority.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -25,18 +30,30 @@
 		"prepublishOnly": "n8n-node prerelease"
 	},
 	"files": [
-		"dist"
+		"dist",
+		"README.md",
+		"USAGE_GUIDE.md",
+		"PRIORITY_NODE_USAGE_GUIDE.md",
+		"priority_api_enhanced.md",
+		"SETUP_GITHUB.md",
+		"CONTRIBUTING.md",
+		"CHANGELOG.md",
+		"LICENSE.md",
+		"CODE_OF_CONDUCT.md"
 	],
 	"n8n": {
 		"n8nNodesApiVersion": 1,
 		"strict": true,
 		"credentials": [
 			"dist/credentials/GithubIssuesApi.credentials.js",
-			"dist/credentials/GithubIssuesOAuth2Api.credentials.js"
+			"dist/credentials/GithubIssuesOAuth2Api.credentials.js",
+			"dist/credentials/PriorityApi.credentials.js",
+			"dist/credentials/PriorityOAuth2Api.credentials.js"
 		],
 		"nodes": [
 			"dist/nodes/GithubIssues/GithubIssues.node.js",
-			"dist/nodes/Example/Example.node.js"
+			"dist/nodes/Example/Example.node.js",
+			"dist/nodes/Priority/Priority.node.js"
 		]
 	},
 	"devDependencies": {

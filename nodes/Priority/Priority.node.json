@@ -1,0 +1,16 @@
+{
+	"node": "n8n-nodes-priority",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["ERP", "OData", "Business"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://prioritysoftware.github.io/restapi/#/Authenticating%20with%20the%20Rest%20API" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://prioritysoftware.github.io/restapi/" }
+		]
+	}
+}
+
+
