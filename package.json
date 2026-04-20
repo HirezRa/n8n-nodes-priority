@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-priority",
-	"version": "0.3.5",
+	"version": "0.3.6",
 	"description": "n8n community node for Priority REST (OData) API with comprehensive documentation and examples",
 	"license": "MIT",
 	"homepage": "https://github.com/HirezRa/n8n-nodes-priority#readme",

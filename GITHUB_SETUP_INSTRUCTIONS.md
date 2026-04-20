@@ -126,3 +126,5 @@ jobs:
 - Git repository מוכן
 - Remote מוגדר ל-GitHub
 - כל הקבצים מוכנים
+
+

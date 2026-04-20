@@ -81,6 +81,13 @@ export class PriorityApi implements ICredentialType {
 			default: 3,
 			description: 'Language code for multi-lingual installations (3=US English)',
 		},
+		{
+			displayName: 'Enable API Trace',
+			name: 'enableTrace',
+			type: 'boolean',
+			default: false,
+			description: 'Enable X-App-Trace header for troubleshooting API behavior',
+		},
 	];
 
 	authenticate: IAuthenticateGeneric = {
@@ -91,6 +98,7 @@ export class PriorityApi implements ICredentialType {
 				Authorization: '={{$credentials?.authType === "basic" ? "Basic " + Buffer.from(($credentials?.username || "") + ":" + ($credentials?.password || "")).toString("base64") : $credentials?.authType === "pat" ? "Basic " + Buffer.from(($credentials?.accessToken || "") + ":PAT").toString("base64") : undefined}}',
 				'X-App-Id': '={{$credentials?.appId || undefined}}',
 				'X-App-Key': '={{$credentials?.appKey || undefined}}',
+				'X-App-Trace': '={{$credentials?.enableTrace ? "1" : undefined}}',
 				Accept: 'application/json',
 				'Content-Type': 'application/json',
 			},

@@ -5,12 +5,14 @@
 	"categories": ["ERP", "OData", "Business"],
 	"resources": {
 		"credentialDocumentation": [
-			{ "url": "https://prioritysoftware.github.io/restapi/#/Authenticating%20with%20the%20Rest%20API" }
+			{ "url": "https://prioritysoftware.github.io/restapi/authenticate/" }
 		],
 		"primaryDocumentation": [
 			{ "url": "https://prioritysoftware.github.io/restapi/" }
 		]
 	}
 }
+
+
 
 

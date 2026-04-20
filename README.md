@@ -36,7 +36,7 @@ npm install n8n-nodes-priority
 
 ### 4. Demo Environment (Free Testing)
 Use Priority's demo environment for testing:
-- **Service Root**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp`
+- **Service Root**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo`
 - **Username**: `apidemo`
 - **Password**: `123`
 - **Note**: Demo data is read-only

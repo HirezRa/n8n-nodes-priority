@@ -180,11 +180,12 @@ Scope: openid rest_api
 **Query Options**:
 ```json
 {
-  "$since": "2024-01-15T08:00:00+02:00",
+  "$since": "2024-01-15T06:00:00Z",
   "$select": "ORDNAME,CUSTNAME,CURDATE",
   "$expand": "ORDERITEMS_SUBFORM($select=PARTNAME,TQUANT)"
 }
 ```
+מומלץ להשתמש ב-UTC (`Z`) עבור `$since` כדי להימנע מפערי סנכרון בזמן שינויי שעון קיץ.
 
 ### דוגמה 5: העלאת קובץ מצורף
 
@@ -329,7 +330,7 @@ Scope: openid rest_api
 {
   "Collection": "ORDERS",
   "Query Options": {
-    "$since": "2024-01-15T08:00:00+02:00"
+    "$since": "2024-01-15T06:00:00Z"
   }
 }
 ```
@@ -422,7 +423,7 @@ Error: Forbidden
   "Operation": "Get Many", 
   "Collection": "CUSTOMERS",
   "Query Options": {
-    "$since": "2024-01-01T00:00:00+02:00",
+    "$since": "2024-01-01T00:00:00Z",
     "$select": "CUSTNAME,CUSTDES,EMAIL,PHONE,ADDRESS",
     "$expand": "CUSTNOTESA_SUBFORM($select=NOTE,CURDATE)",
     "$orderby": "CUSTNAME"
@@ -514,3 +515,5 @@ Error: Forbidden
 ---
 
 *נוצר עבור n8n-nodes-priority v0.3.1*
+
+

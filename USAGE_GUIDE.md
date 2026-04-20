@@ -28,7 +28,7 @@ The Priority Community Node provides complete integration with Priority ERP syst
 
 ### Demo Environment
 For testing, you can use the free demo environment:
-- **URL**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp`
+- **URL**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo`
 - **Username**: `apidemo`
 - **Password**: `123`
 - **Version**: 25.0
@@ -159,7 +159,7 @@ Scope: openid rest_api
 **Query Options**:
 ```json
 {
-  "$since": "2024-10-01T00:00:00+02:00",
+  "$since": "2024-10-01T00:00:00Z",
   "$select": "CUSTNAME,CUSTDES,EMAIL,PHONE",
   "$orderby": "CUSTNAME"
 }
@@ -250,11 +250,12 @@ Scope: openid rest_api
 **Query Options**:
 ```json
 {
-  "$since": "2024-01-15T08:00:00+02:00",
+  "$since": "2024-01-15T06:00:00Z",
   "$select": "ORDNAME,CUSTNAME,CURDATE",
   "$expand": "ORDERITEMS_SUBFORM($select=PARTNAME,TQUANT)"
 }
 ```
+Use UTC (`Z`) for `$since` to avoid DST-related sync gaps.
 
 ### Example 5: Upload Attachment
 
@@ -386,7 +387,7 @@ Scope: openid rest_api
 **Query Options**:
 ```json
 {
-  "$since": "2024-10-01T00:00:00+02:00",
+  "$since": "2024-10-01T00:00:00Z",
   "$select": "CUSTNAME,CUSTDES,EMAIL,PHONE,ADDRESS,STATENAME",
   "$expand": "CUSTNOTESA_SUBFORM($select=NOTE,CURDATE)",
   "$orderby": "CUSTNAME"
@@ -512,7 +513,7 @@ Scope: openid rest_api
 {
   "Collection": "ORDERS",
   "Query Options": {
-    "$since": "2024-01-15T08:00:00+02:00"
+    "$since": "2024-01-15T06:00:00Z"
   }
 }
 ```
@@ -563,7 +564,7 @@ Scope: openid rest_api
 
 ### 8. Demo Environment Testing
 Use the free demo environment for testing:
-- **URL**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp`
+- **URL**: `https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo`
 - **Username**: `apidemo`
 - **Password**: `123`
 - **Version**: 25.0
@@ -652,7 +653,7 @@ Error: Forbidden
   "Operation": "Get Many", 
   "Collection": "CUSTOMERS",
   "Query Options": {
-    "$since": "2024-01-01T00:00:00+02:00",
+    "$since": "2024-01-01T00:00:00Z",
     "$select": "CUSTNAME,CUSTDES,EMAIL,PHONE,ADDRESS",
     "$expand": "CUSTNOTESA_SUBFORM($select=NOTE,CURDATE)",
     "$orderby": "CUSTNAME"

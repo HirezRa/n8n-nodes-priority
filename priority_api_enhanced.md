@@ -56,7 +56,7 @@ OData-Version: 4.0
 
 **פרטי גישה חופשיים:**
 ```
-URL: https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp
+URL: https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo
 Username: apidemo
 Password: 123
 Version: 25.0
@@ -64,7 +64,7 @@ Version: 25.0
 
 **דוגמת בדיקת חיבור:**
 ```bash
-curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp/CUSTOMERS" \
+curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo/CUSTOMERS" \
   -u "apidemo:123" \
   -H "Accept: application/json"
 ```
@@ -199,7 +199,7 @@ Accept: application/json
 
 **cURL:**
 ```bash
-curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp/" \
+curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo/" \
   -u "apidemo:123" \
   -H "Accept: application/json"
 ```
@@ -244,7 +244,7 @@ Accept: application/xml
 
 **cURL:**
 ```bash
-curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp/\$metadata" \
+curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo/\$metadata" \
   -u "apidemo:123" \
   -H "Accept: application/xml"
 ```
@@ -305,7 +305,7 @@ Accept: application/json
 
 **cURL:**
 ```bash
-curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp/GetPriorityVersion()" \
+curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo/GetPriorityVersion()" \
   -u "apidemo:123" \
   -H "Accept: application/json"
 ```
@@ -363,7 +363,7 @@ Accept: application/json
 
 **cURL:**
 ```bash
-curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp/CUSTOMERS" \
+curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo/CUSTOMERS" \
   -u "apidemo:123" \
   -H "Accept: application/json"
 ```
@@ -404,7 +404,7 @@ Accept: application/json
 
 **cURL:**
 ```bash
-curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp/CUSTOMERS('T000001')" \
+curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo/CUSTOMERS('T000001')" \
   -u "apidemo:123" \
   -H "Accept: application/json"
 ```
@@ -451,7 +451,7 @@ Accept: application/json
 
 **cURL:**
 ```bash
-curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/tp/ORDERS('SO17000003')/ORDERITEMS_SUBFORM" \
+curl -X GET "https://t.eu.priority-connect.online/odata/Priority/tabbtd38.ini/usdemo/ORDERS('SO17000003')/ORDERITEMS_SUBFORM" \
   -u "apidemo:123" \
   -H "Accept: application/json"
 ```
@@ -630,21 +630,21 @@ curl -X GET "https://server.com/odata/Priority/tabula.ini/company/ORDERS?\$filte
 
 **Request:**
 ```http
-GET https://server.com/odata/Priority/tabula.ini/company/ORDERS?$since=2024-10-01T00:00:00%2B02:00
+GET https://server.com/odata/Priority/tabula.ini/company/ORDERS?$since=2024-10-01T00:00:00Z
 Authorization: Basic {credentials}
 Accept: application/json
 ```
 
 **cURL:**
 ```bash
-curl -X GET "https://server.com/odata/Priority/tabula.ini/company/ORDERS?\$since=2024-10-01T00:00:00%2B02:00" \
+curl -X GET "https://server.com/odata/Priority/tabula.ini/company/ORDERS?\$since=2024-10-01T00:00:00Z" \
   -u "apiuser:password" \
   -H "Accept: application/json"
 ```
 
 **עם הרחבת subforms:**
 ```http
-GET https://server.com/odata/Priority/tabula.ini/company/ORDERS?$since=2024-10-01T00:00:00%2B02:00&$expand=ORDERITEMS_SUBFORM
+GET https://server.com/odata/Priority/tabula.ini/company/ORDERS?$since=2024-10-01T00:00:00Z&$expand=ORDERITEMS_SUBFORM
 ```
 
 ### 5.5 מיון (Order By)
@@ -2052,7 +2052,7 @@ const yesterdayReport = await reporter.generateDailySalesReport(
 **3. השתמש ב-$since לסנכרון:**
 ```
 ❌ GET /ORDERS (מחזיר הכל)
-✅ GET /ORDERS?$since=2024-10-01T00:00:00%2B02:00
+✅ GET /ORDERS?$since=2024-10-01T00:00:00Z
 ```
 
 **4. Batch במקום בקשות מרובות:**

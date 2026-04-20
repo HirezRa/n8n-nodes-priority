@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.6] - 2026-04-20
+
+### Added
+- Optional credential-level API tracing via `X-App-Trace: 1`
+- Retry logic for throttling responses (`429`) in Priority transport requests
+
+### Changed
+- Batch execution now respects selected response format by sending the matching `Accept` header
+- Demo environment examples updated from `.../tp` to `.../usdemo`
+- `$since` examples and hints updated to recommend UTC (`Z`) format for DST-safe sync
+
+### Removed
+- Unused dependency `n8n-nodes-whatsable`
+
 ## [0.3.5] - 2024-10-19
 
 ### Added

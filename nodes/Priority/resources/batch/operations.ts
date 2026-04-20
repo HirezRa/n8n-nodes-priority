@@ -33,12 +33,20 @@ export async function execute(this: IExecuteFunctions, items: INodeExecutionData
 
 		if (operation === 'execute') {
 			const batchOperations = this.getNodeParameter('batchOperations', i) as unknown as IDataObject[];
+			const responseFormat = this.getNodeParameter('responseFormat', i) as string;
 			
 			const body: IDataObject = {
 				requests: batchOperations,
 			};
 			
-			const res = await priorityApiRequest.call(this, 'POST', '/$batch', {}, body);
+			const res = await priorityApiRequest.call(
+				this,
+				'POST',
+				'/$batch',
+				{},
+				body,
+				{ Accept: responseFormat },
+			);
 			returnData.push({ json: res });
 			continue;
 		}

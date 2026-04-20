@@ -17,3 +17,5 @@ export const attachmentDescription: INodeProperties[] = [
 	},
 	...operations.description,
 ];
+
+

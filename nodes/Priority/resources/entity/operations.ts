@@ -42,7 +42,7 @@ export const description: INodeProperties[] = [
 			], description: 'Response format' },
 			{ displayName: '$Orderby', name: '$orderby', type: 'string', default: '', description: 'Sort expression. Examples: CURDATE desc, CUSTDES asc, TOTPRICE desc.' },
 			{ displayName: '$Select', name: '$select', type: 'string', default: '', description: 'Comma-separated field list. Examples: CUSTNAME,CUSTDES,EMAIL or ORDNAME,CURDATE,TOTPRICE.' },
-			{ displayName: '$Since', name: '$since', type: 'string', default: '', description: 'ISO datetime for incremental sync (requires BPM). Format: 2024-01-01T00:00:00+02:00.' },
+			{ displayName: '$Since', name: '$since', type: 'string', default: '', description: 'ISO datetime for incremental sync (requires BPM). Prefer UTC format to avoid DST issues, e.g. 2024-01-01T00:00:00Z.' },
 			{ displayName: '$Skip', name: '$skip', type: 'number', typeOptions: { minValue: 0 }, default: 0, description: 'Number of records to skip (for pagination)' },
 			{ displayName: '$Top', name: '$top', type: 'number', typeOptions: { minValue: 1 }, default: 100, description: 'Number of records to return (max recommended: 1000)' },
 		],
